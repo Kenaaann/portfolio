@@ -544,3 +544,52 @@ footer{
 footer a:hover{
     color: var(--fond);
 }
+
+/* ============ 11. RESPONSIVE ============ */
+@media (max-width: 768px) {
+    #hero{
+        min-height: auto;
+    }
+
+    .header-contenu{
+        display: flex;
+        flex-direction: column;
+        gap: var(--espace-s);
+    }
+
+    header nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: var(--taille-texte);
+        gap: var(--espace-s);
+    }
+
+    .hard-skills, .soft-skills, .formations, .experiences, .loisirs{
+        grid-template-columns: 1fr;
+        gap: var(--espace-m);
+    }
+
+    .soft-skill, .formation, .experience, .loisir{
+        border-left: none;
+        border-top: var(--bordure);
+        padding-top: var(--espace-m);
+        padding-left: 0;
+    }
+
+    .soft-skill:first-child, .formation:first-child, .experience:first-child, .loisir:first-child{
+        border-top: none;
+    }
+
+    .projet:first-child{
+        grid-column: span 1;
+    }
+
+    ul.skills li{
+        width: 90px;
+        height: 100px;
+    }
+
+    section{
+    padding: var(--espace-l) 0;
+}
+}
