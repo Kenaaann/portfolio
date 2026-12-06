@@ -129,7 +129,7 @@ header .header-contenu{
 header .logo{
     font-family: var(--font-titre);
     text-transform: uppercase;
-    font-size: var(--taille-h2);
+    font-size: var(--taille-h3);
     text-decoration:overline underline;
     text-underline-offset: 10px;
     font-weight: bold;
@@ -386,8 +386,119 @@ ul.skills .apprentissage::after{
 }
 
 /* ============ 8. PROJETS ============ */
+.projets{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--espace-l);
+}
+
+.projet{
+    background-color: white;
+    border: var(--bordure);
+    box-shadow: var(--ombre);
+    padding: var(--espace-m);
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-s);
+    transition: box-shadow 0.2s ease-out, transform 0.2s ease-out;
+}
+
+.projet:first-child{
+    grid-column:span 2 ;
+}
+
+.projet img{
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: contain;
+    filter: grayscale(1);
+    transition: filter 0.2s ease-out;
+}
+
+.projet:hover{
+    transform: translate(-4px, -4px);
+    box-shadow: var(--ombre-survol);
+}
+
+.projet:hover img{
+    filter: grayscale(0);
+}
+
+.contexte{
+    font-family: var(--font-titre);
+    font-size: var(--taille-petit);
+    color: var(--gris);
+}
+
+.technos{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace-s);
+    font-family: var(--font-titre);
+    font-size: var(--taille-petit);
+}
+
+.technos li::before{
+    content: "[";
+    color: var(--accent);
+}
+
+.technos li::after{
+    content: "]";
+    color: var(--accent);
+}
+
+.statut{
+    border: var(--bordure);
+    font-family: var(--font-titre);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: var(--taille-petit);
+    transform: rotate(-1.3deg);
+    align-self: flex-start;
+    margin-top: auto;
+    background-color: lightgreen;
+    padding: 2px 8px;
+}
+
+.en-cours{
+    background-color: var(--accent);
+}
+
+.sans-image::before{
+    content: "{ API }";
+    background-color: var(--accent);
+    font-family: var(--font-titre);
+    font-size: var(--taille-h2);
+    aspect-ratio: 16/9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: var(--bordure);
+    font-weight: bold;
+}
 
 /* ============ 9. LOISIRS ============ */
+.loisirs{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.loisir{
+    padding: 0 var(--espace-l);
+    border-left: var(--bordure);
+}
+
+.loisir:first-child{
+    border-left: none;
+    padding-left: 0;
+}
+
+.loisir h3{
+    font-size: 1rem;
+    color: var(--accent);
+}
 
 /* ============ 10. CONTACT ============ */
 
