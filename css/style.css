@@ -501,5 +501,46 @@ ul.skills .apprentissage::after{
 }
 
 /* ============ 10. CONTACT ============ */
+#contact{
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-m);
+    align-items: flex-start;
+}
+
+.contact-email{
+    font-family: var(--font-titre);
+    font-weight: bold;
+    font-size: clamp(1.5rem, 5vw, 3.5rem);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
+    transition: all 0.3s ease-out;
+    overflow-wrap: anywhere;
+}
+
+.contact-email:hover{
+    text-decoration-color: var(--accent);
+}
+
+.contact-liens{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace-l);
+}
 
 /* ============ 11. FOOTER ============ */
+footer{
+    border-top: var(--bordure);
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-titre);
+    font-size: var(--taille-petit);
+    padding: var(--espace-m) clamp(1rem, 5vw, 4rem);
+    background-color: var(--accent);
+}
+
+footer a:hover{
+    color: var(--fond);
+}
